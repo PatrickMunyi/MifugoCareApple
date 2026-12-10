@@ -4,4 +4,16 @@
    <FileRef
       location = "self:">
    </FileRef>
+   <FileRef
+      location = "group:AuthViewModel.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LoginView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:ContentView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:KeychainHelper.swift">
+   </FileRef>
 </Workspace>

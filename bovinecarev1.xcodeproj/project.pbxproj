@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		04C055512F7A9B97005C9EE4 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 04C055502F7A9B97005C9EE4 /* GoogleSignIn */; };
+		04C055532F7A9CE9005C9EE4 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 04C055522F7A9CE9005C9EE4 /* GoogleSignInSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		04B77F872F4DC8A9008A454A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +34,22 @@
 		04B77F902F4DC8A9008A454A /* bovinecarev1UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = bovinecarev1UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		04B848862F5C939100DFE19D /* Exceptions for "bovinecarev1" folder in "bovinecarev1" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 04B77F782F4DC8A7008A454A /* bovinecarev1 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		04B77F7B2F4DC8A7008A454A /* bovinecarev1 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				04B848862F5C939100DFE19D /* Exceptions for "bovinecarev1" folder in "bovinecarev1" target */,
+			);
 			path = bovinecarev1;
 			sourceTree = "<group>";
 		};
@@ -52,6 +70,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04C055512F7A9B97005C9EE4 /* GoogleSignIn in Frameworks */,
+				04C055532F7A9CE9005C9EE4 /* GoogleSignInSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +98,7 @@
 				04B77F7B2F4DC8A7008A454A /* bovinecarev1 */,
 				04B77F892F4DC8A9008A454A /* bovinecarev1Tests */,
 				04B77F932F4DC8A9008A454A /* bovinecarev1UITests */,
+				04C0554F2F7A9B97005C9EE4 /* Frameworks */,
 				04B77F7A2F4DC8A7008A454A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +111,13 @@
 				04B77F902F4DC8A9008A454A /* bovinecarev1UITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		04C0554F2F7A9B97005C9EE4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +140,8 @@
 			);
 			name = bovinecarev1;
 			packageProductDependencies = (
+				04C055502F7A9B97005C9EE4 /* GoogleSignIn */,
+				04C055522F7A9CE9005C9EE4 /* GoogleSignInSwift */,
 			);
 			productName = bovinecarev1;
 			productReference = 04B77F792F4DC8A7008A454A /* bovinecarev1.app */;
@@ -171,7 +201,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2620;
-				LastUpgradeCheck = 2620;
+				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					04B77F782F4DC8A7008A454A = {
 						CreatedOnToolsVersion = 26.2;
@@ -195,6 +225,9 @@
 			);
 			mainGroup = 04B77F702F4DC8A7008A454A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				04C0554E2F7A9241005C9EE4 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 04B77F7A2F4DC8A7008A454A /* Products */;
 			projectDirPath = "";
@@ -328,6 +361,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -385,6 +419,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -395,23 +430,35 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = bovinecarev1/bovinecarev1.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = AL3FZ6WFD8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_FILE = bovinecarev1/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MifugoCare;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSCameraUsageDescription = "MifugoCare uses your camera to photograph animals and verify task completions.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "MifugoCare may use your location to tag farm records.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "MifugoCare saves animal photos to your photo library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "MifugoCare requires photo library access to select pictures for animals and care tasks.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.8;
 				PRODUCT_BUNDLE_IDENTIFIER = com.klaxondigital.bovinecarev1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -427,23 +474,35 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = bovinecarev1/bovinecarev1.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = AL3FZ6WFD8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_FILE = bovinecarev1/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MifugoCare;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSCameraUsageDescription = "MifugoCare uses your camera to photograph animals and verify task completions.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "MifugoCare may use your location to tag farm records.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "MifugoCare saves animal photos to your photo library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "MifugoCare requires photo library access to select pictures for animals and care tasks.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.8;
 				PRODUCT_BUNDLE_IDENTIFIER = com.klaxondigital.bovinecarev1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -578,6 +637,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		04C0554E2F7A9241005C9EE4 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		04C055502F7A9B97005C9EE4 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 04C0554E2F7A9241005C9EE4 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		04C055522F7A9CE9005C9EE4 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 04C0554E2F7A9241005C9EE4 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 04B77F712F4DC8A7008A454A /* Project object */;
 }
