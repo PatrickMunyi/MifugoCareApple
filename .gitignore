@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+**/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Build artefacts
+DerivedData/
+.derived/
+.derived-signed/
+build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager local state
+.swiftpm/
+
+# Secrets and local OAuth configuration
+client_*.apps.googleusercontent.com.plist
+.env
+*.secrets
